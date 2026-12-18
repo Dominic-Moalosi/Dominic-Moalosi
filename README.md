@@ -1,5 +1,5 @@
 
-# Hi, I'm Motsoane 👋
+# Hello, I am Motsoane Katleho Moalosi👋
 
 ### Creative Technologist | Digital Innovation | 3D & Animation
 
